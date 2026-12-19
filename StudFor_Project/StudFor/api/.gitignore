@@ -1,0 +1,4 @@
+.env
+storage_data/*
+!storage_data/.gitkeep
+vendor/

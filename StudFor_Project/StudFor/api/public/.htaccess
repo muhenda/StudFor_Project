@@ -1,0 +1,6 @@
+# Apache: send every request that is not a real file to index.php (front controller)
+RewriteEngine On
+RewriteCond %{HTTP:Authorization} ^(.*)
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%1]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]

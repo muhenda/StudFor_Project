@@ -1,0 +1,8 @@
+api/.env
+api/storage_data/*
+!api/storage_data/.gitkeep
+storage/data/
+storage/weed.exe
+desktop_app/.dart_tool/
+desktop_app/build/
+*.log

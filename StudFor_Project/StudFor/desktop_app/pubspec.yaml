@@ -1,0 +1,27 @@
+name: studfor_desktop
+description: StudFor desktop client - study resources and AI tutor (talks ONLY to the PHP API).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.7.0                    # HTTP client: interceptors, multipart upload, download
+  provider: ^6.1.2               # simple state management
+  flutter_secure_storage: ^9.2.2 # token kept in OS-backed secure storage (Windows Credential Locker)
+  file_picker: ^8.1.2            # choose a file to upload
+  path_provider: ^2.1.4          # downloads folder
+  url_launcher: ^6.3.0           # open downloaded files with the default app
+  intl: ^0.19.0                  # date formatting
+  material_ui: ^0.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
